@@ -1,0 +1,76 @@
+{
+  "baseline_destroy": {
+    "params": {
+      "c": 0.15,
+      "delta": 0.7,
+      "k": 0.1,
+      "s": 0.05,
+      "r": 0.2,
+      "e": 0.1
+    },
+    "laissez": {
+      "regime": "laissez",
+      "p1": 0.5874999999999999,
+      "Q1": 0.4125,
+      "p2": 0.575,
+      "q2": NaN,
+      "xn": 0.425,
+      "xr": 0.0,
+      "destroyed": 0.0825,
+      "returns": 0.0825,
+      "cs1": 0.06806250000000003,
+      "cs2": 0.09031250000000005,
+      "profit": 0.31675,
+      "env": 0.00825,
+      "welfare": 0.46687500000000004,
+      "feasible": true
+    },
+    "ban": {
+      "regime": "ban",
+      "p1": 0.59735279564572,
+      "Q1": 0.4026472043542801,
+      "p2": 0.575,
+      "q2": 0.3855888174171202,
+      "xn": 0.36862939139040096,
+      "xr": 0.08052944087085602,
+      "destroyed": 0.0,
+      "returns": 0.08052944087085602,
+      "cs1": 0.06484990846972694,
+      "cs2": 0.09099342403893211,
+      "profit": 0.31168666501731823,
+      "env": 0.0,
+      "welfare": 0.4675299975259773,
+      "feasible": true
+    },
+    "tax": {
+      "regime": "tax",
+      "p1": 0.59735279564572,
+      "Q1": 0.4026472043542801,
+      "p2": 0.575,
+      "q2": 0.3855888174171202,
+      "xn": 0.36862939139040096,
+      "xr": 0.08052944087085602,
+      "destroyed": 0.0,
+      "returns": 0.08052944087085602,
+      "cs1": 0.06484990846972694,
+      "cs2": 0.09099342403893211,
+      "profit": 0.31168666501731823,
+      "env": 0.0,
+      "welfare": 0.4675299975259773,
+      "feasible": true,
+      "tau": 0.1
+    },
+    "e_star": 0.0920606360487608
+  },
+  "closed_forms": {
+    "p2_int": "c/2 + 1/2",
+    "q2_int": "delta/2 + k/2 + s/2",
+    "xr_int": "(-c*delta + k + s)/(2*delta*(delta - 1))",
+    "xr_planner": "(-c*delta - e + k + s)/(delta*(delta - 1))",
+    "xr_comp": "(-c*delta + k + s)/(delta*(delta - 1))",
+    "shadow": "2*R*delta**2 - 2*R*delta + c*delta - k - s",
+    "p1_A": "(-c + r*s + r - 1)/(2*(r - 1))",
+    "p1_B": "(c*delta*r - c + 2*delta**2*r**2 - 2*delta*r**2 - k*r + r - 1)/(2*(delta**2*r**2 - delta*r**2 + r - 1))",
+    "e_star": "3*(c**2*delta**2*r**2 - 2*c**2*delta**2*r - c**2*delta*r + 2*c**2*delta + 2*c*delta**2*r**2*s - 2*c*delta**2*r**2 + 2*c*delta**2*r - 2*c*delta*k*r**2 + 2*c*delta*k*r - 2*c*delta*r**2*s + 2*c*delta*r - 2*c*delta + 2*c*k*r - 2*c*k + 2*c*r*s - 2*c*s - delta**2*r**3*s**2 + 2*delta**2*r**3*s - delta**2*r**3 - 2*delta**2*r**2*s + 2*delta**2*r**2 - delta**2*r + delta*r**3*s**2 - 2*delta*r**3*s + delta*r**3 + 2*delta*r**2*s - 2*delta*r**2 + delta*r + k**2*r**2 - k**2*r + 2*k*r**2 - 4*k*r + 2*k - r**2*s**2 + 2*r**2*s + r*s**2 - 4*r*s + 2*s)/(4*(c*delta**2*r**2 - c*delta*r**2 + c*r - c - delta**2*r**3*s + delta**2*r**3 - delta**2*r**2 + delta*r**3*s - delta*r**3 + delta*r**2 - r**2*s + r**2 + r*s - 2*r + 1))"
+  }
+}

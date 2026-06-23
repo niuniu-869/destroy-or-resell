@@ -1,0 +1,32 @@
+check,passed,detail
+P1_threshold,True,
+P1_markup_monotone,True,c 越低（毛利越高）翻新越少
+P2_halving_planner,True,
+P2_halving_comp,True,
+P2_comp_equals_planner_e0,True,
+P2_externality_band,True,
+P3_ban_q_low,True,
+P3_ban_p2_invariant,True,
+P3_ban_CS2_up,True,
+P3_ban_Q1_down,True,
+P3_ban_p1_up,True,
+P3_ban_CS1_down,True,
+P3_ban_profit_down,True,
+P3_estar_threshold,True,e*=0.0921
+P3_estar_inc_k,True,
+P4_pigou_margin,True,
+P4_tax_dominates_ban_wasteful,True,
+P4_halving_survives_tax,True,庇古税修复广延边际、保留集约减半
+P5_ban_squeezes_returns,True,returns 0.0219 → 0.0180
+P5_ban_degrades_return_option,True,refund 0.2267→0.2184
+P5_uncapped_fee_rises,True,f 0.2900→0.2900
+P4iii_noflip_formula,True,ΔW=-0.002430 vs 闭式 -0.002430
+P4iii_noflip_tax_hurts_when_re_small,True,
+P4iii_counterexample_tax_helps,True,ΔW=+0.000022（re>2A 时不翻转的税反而升福利）
+independent_bruteforce_destroy,True,"closed=0.31675, brute=0.31674"
+independent_bruteforce_destroy_ban,True,"closed=0.31169, brute=0.31132"
+independent_bruteforce_interior,True,"closed=0.19136, brute=0.19121"
+independent_bruteforce_corner,True,"closed=0.22869, brute=0.22862"
+domain_guard_flags_infeasible,True,
+shadow_consistent,True,
+dW_linear_in_e,True,

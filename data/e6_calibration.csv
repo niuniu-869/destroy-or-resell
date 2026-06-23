@@ -1,0 +1,4 @@
+name,c,delta,k,s,r,e,reality,cdelta,ks,predicted,share_destroyed,e_star,ban_welfare_gain
+luxury_leather,0.06,0.6,0.1,0.02,0.08,0.05,Burberry/Richemont destroy returns & buybacks,0.036,0.12000000000000001,destroy_all,1.0,0.13876287447228713,-0.003325134462840107
+fast_fashion,0.16,0.78,0.08,0.02,0.28,0.09,"mixed: restock majority, landfill share documented (JRC)",0.12480000000000001,0.1,interior,0.3429484235707714,,0.003035055563121003
+consumer_electronics,0.45,0.8,0.1,0.15,0.1,0.12,Apple/Dell certified refurbished programs,0.36000000000000004,0.25,refurb_all,0.0,,0.0
